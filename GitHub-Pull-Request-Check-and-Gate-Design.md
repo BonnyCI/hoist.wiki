@@ -1,3 +1,5 @@
+This page is a statement of how things should be, not how things currently are. This design document should be used to further work on our project until we can meet the desired design.
+
 # Check
 A check pipeline runs tests on a newly opened or modified pull request. GitHub will send a web hook when a PR is created or modified. Zuul reacts to these hooks by way of a trigger, and a pipeline can be configured to react to such a trigger.
 
